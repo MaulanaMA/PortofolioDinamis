@@ -1,0 +1,307 @@
+/* Custom CSS untuk Portfolio Interaktif */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* Base Styles */
+* {
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+}
+
+.dark ::-webkit-scrollbar-track {
+    background: #1f2937;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: #4b5563;
+}
+
+/* Button Styles */
+.btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-600 transition-all duration-300 inline-flex items-center justify-center shadow-lg hover:shadow-xl transform hover:-translate-y-1;
+}
+
+.btn-secondary {
+    @apply bg-secondary text-white px-6 py-3 rounded-lg font-semibold hover:bg-purple-600 transition-all duration-300 inline-flex items-center justify-center shadow-lg hover:shadow-xl;
+}
+
+.btn-success {
+    @apply bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition-all duration-300 inline-flex items-center justify-center shadow-lg hover:shadow-xl;
+}
+
+.btn-warning {
+    @apply bg-yellow-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-yellow-600 transition-all duration-300 inline-flex items-center justify-center shadow-lg hover:shadow-xl;
+}
+
+.btn-info {
+    @apply bg-cyan-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-cyan-600 transition-all duration-300 inline-flex items-center justify-center shadow-lg hover:shadow-xl;
+}
+
+.btn-outline {
+    @apply border-2 border-primary text-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary hover:text-white transition-all duration-300 inline-flex items-center justify-center;
+}
+
+/* Input Styles */
+.editor-input {
+    @apply w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 shadow-sm focus:shadow-md;
+}
+
+.editor-input:focus {
+    @apply transform scale-[1.02];
+}
+
+.contact-input {
+    @apply w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300;
+}
+
+/* Navigation */
+.nav-link {
+    @apply text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors duration-300 font-medium;
+}
+
+/* Section Title */
+.section-title {
+    @apply text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4;
+}
+
+/* Skill Card */
+.skill-card {
+    @apply bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-gray-700;
+}
+
+.skill-card:hover {
+    @apply border-primary;
+}
+
+/* Project Card */
+.project-card {
+    @apply bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden border border-gray-100 dark:border-gray-700;
+}
+
+.project-card:hover {
+    @apply border-primary;
+}
+
+/* Social Links */
+.social-link {
+    @apply w-12 h-12 rounded-lg flex items-center justify-center text-white transition-all duration-300 transform hover:scale-110;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.animate-fadeInUp {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.animate-fadeInLeft {
+    animation: fadeInLeft 0.6s ease-out;
+}
+
+.animate-fadeInRight {
+    animation: fadeInRight 0.6s ease-out;
+}
+
+/* Gradient Text */
+.gradient-text {
+    @apply bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent;
+}
+
+/* Glass Effect */
+.glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark .glass {
+    background: rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Skill Tag */
+.skill-tag {
+    @apply inline-flex items-center px-4 py-2 bg-gradient-to-r from-primary to-secondary text-white rounded-full text-sm font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 border border-white/20;
+}
+
+.skill-tag button {
+    @apply ml-2 w-5 h-5 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition-all duration-300 hover:rotate-90;
+}
+
+.skill-tag:hover {
+    @apply shadow-2xl transform scale-110;
+}
+
+/* Project Item in Editor */
+.project-item {
+    @apply bg-white dark:bg-gray-800 p-5 rounded-xl border border-gray-200 dark:border-gray-600 space-y-4 relative shadow-sm hover:shadow-md transition-all duration-300;
+}
+
+.project-item .remove-btn {
+    @apply absolute top-3 right-3 w-7 h-7 bg-gradient-to-r from-red-500 to-red-600 text-white rounded-full flex items-center justify-center text-xs hover:from-red-600 hover:to-red-700 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-xl transform hover:scale-105;
+}
+
+.project-item .remove-btn:hover {
+    @apply rotate-90;
+}
+
+/* Loading Animation */
+.loading {
+    @apply relative;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid transparent;
+    border-top: 2px solid #3b82f6;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Notification */
+.notification {
+    @apply fixed top-4 right-4 bg-white dark:bg-gray-800 text-gray-900 dark:text-white px-6 py-4 rounded-lg shadow-2xl border border-gray-200 dark:border-gray-700 z-50 transform translate-x-full transition-transform duration-300;
+}
+
+.notification.show {
+    @apply translate-x-0;
+}
+
+.notification.success {
+    @apply border-green-500 bg-green-50 dark:bg-green-900/20 text-green-800 dark:text-green-200;
+}
+
+.notification.error {
+    @apply border-red-500 bg-red-50 dark:bg-red-900/20 text-red-800 dark:text-red-200;
+}
+
+.notification.info {
+    @apply border-blue-500 bg-blue-50 dark:bg-blue-900/20 text-blue-800 dark:text-blue-200;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .section-title {
+        @apply text-2xl md:text-3xl;
+    }
+    
+    .hero-title {
+        @apply text-3xl md:text-4xl;
+    }
+    
+    .skill-card {
+        @apply p-4;
+    }
+    
+    .project-card {
+        @apply mx-2;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    
+    .bg-gradient-to-r,
+    .bg-gradient-to-br {
+        background: #3b82f6 !important;
+    }
+    
+    .text-white {
+        color: white !important;
+    }
+    
+    .shadow-lg,
+    .shadow-xl,
+    .shadow-2xl {
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    }
+}
+
+/* Custom Utilities */
+.text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.backdrop-blur-custom {
+    backdrop-filter: blur(20px);
+}
+
+/* Hover Effects */
+.hover-lift {
+    @apply transition-transform duration-300;
+}
+
+.hover-lift:hover {
+    @apply transform -translate-y-1;
+}
+
+/* Focus States */
+.focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-gray-800;
+}

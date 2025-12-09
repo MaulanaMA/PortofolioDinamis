@@ -1,0 +1,91 @@
+{
+  "fullName": "Ahmad Rizki Pratama",
+  "nickName": "Rizki",
+  "profession": "Full Stack Developer & UI/UX Designer",
+  "aboutText": "Saya adalah seorang Full Stack Developer dengan passion dalam menciptakan solusi digital yang inovatif dan user-friendly. Dengan pengalaman 3+ tahun dalam pengembangan web dan mobile, saya menguasai berbagai teknologi modern seperti React, Node.js, dan Python. Saya juga memiliki keahlian dalam UI/UX Design yang membantu saya menciptakan aplikasi yang tidak hanya fungsional tetapi juga memiliki pengalaman pengguna yang luar biasa.",
+  "profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+  "skills": [
+    { "name": "JavaScript", "level": 95 },
+    { "name": "React.js", "level": 90 },
+    { "name": "Node.js", "level": 85 },
+    { "name": "Python", "level": 80 },
+    { "name": "Django", "level": 75 },
+    { "name": "PostgreSQL", "level": 85 },
+    { "name": "MongoDB", "level": 80 },
+    { "name": "Docker", "level": 70 },
+    { "name": "AWS", "level": 75 },
+    { "name": "Figma", "level": 90 },
+    { "name": "Adobe XD", "level": 85 },
+    { "name": "Git", "level": 95 },
+    { "name": "TypeScript", "level": 85 },
+    { "name": "Next.js", "level": 80 },
+    { "name": "Tailwind CSS", "level": 90 }
+  ],
+  "projects": [
+    {
+      "name": "E-Commerce Platform",
+      "description": "Platform e-commerce lengkap dengan fitur keranjang belanja, payment gateway, admin dashboard, dan sistem inventory. Dibangun menggunakan React.js untuk frontend dan Node.js dengan Express untuk backend.",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop",
+      "demo": "https://ecommerce-demo.vercel.app",
+      "github": "https://github.com/username/ecommerce-platform",
+      "technologies": ["React.js", "Node.js", "Express", "MongoDB", "Stripe API", "JWT"]
+    },
+    {
+      "name": "Task Management App",
+      "description": "Aplikasi manajemen tugas dengan fitur drag & drop, real-time collaboration, notifikasi push, dan analytics dashboard. Menggunakan React dengan Socket.io untuk real-time features.",
+      "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop",
+      "demo": "https://taskmanager-demo.netlify.app",
+      "github": "https://github.com/username/task-manager",
+      "technologies": ["React.js", "Socket.io", "Node.js", "PostgreSQL", "Redis", "Material-UI"]
+    },
+    {
+      "name": "Weather Dashboard",
+      "description": "Dashboard cuaca interaktif dengan data real-time dari multiple API, menampilkan grafik cuaca, peta interaktif, dan prediksi cuaca 7 hari ke depan dengan visualisasi yang menarik.",
+      "image": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=600&h=400&fit=crop",
+      "demo": "https://weather-dashboard-demo.vercel.app",
+      "github": "https://github.com/username/weather-dashboard",
+      "technologies": ["Vue.js", "Chart.js", "OpenWeather API", "Mapbox", "Vuetify"]
+    },
+    {
+      "name": "Social Media Analytics",
+      "description": "Tool analytics untuk media sosial yang membantu bisnis menganalisis performa konten, engagement rate, dan growth metrics dengan dashboard yang komprehensif dan real-time reporting.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
+      "demo": "https://analytics-demo.herokuapp.com",
+      "github": "https://github.com/username/social-analytics",
+      "technologies": ["Python", "Django", "React.js", "D3.js", "PostgreSQL", "Celery"]
+    },
+    {
+      "name": "Learning Management System",
+      "description": "Platform pembelajaran online dengan fitur video streaming, quiz interaktif, progress tracking, dan sertifikat digital. Mendukung multiple format konten dan gamification.",
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop",
+      "demo": "https://lms-demo.vercel.app",
+      "github": "https://github.com/username/lms-platform",
+      "technologies": ["Next.js", "Prisma", "NextAuth.js", "Stripe", "AWS S3", "Mux"]
+    },
+    {
+      "name": "Cryptocurrency Tracker",
+      "description": "Aplikasi tracking cryptocurrency dengan real-time price updates, portfolio management, price alerts, dan technical analysis tools. Terintegrasi dengan multiple crypto exchanges.",
+      "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=600&h=400&fit=crop",
+      "demo": "https://crypto-tracker-demo.netlify.app",
+      "github": "https://github.com/username/crypto-tracker",
+      "technologies": ["React.js", "Redux", "CoinGecko API", "Chart.js", "Firebase", "PWA"]
+    }
+  ],
+  "education": "S1 Teknik Informatika - Universitas Indonesia (2019-2023) | IPK: 3.85/4.00",
+  "certificates": [
+    "AWS Certified Developer Associate (2023)",
+    "Google Cloud Professional Developer (2023)",
+    "Meta Front-End Developer Certificate (2022)",
+    "MongoDB Certified Developer (2022)",
+    "Certified Kubernetes Application Developer - CKAD (2023)",
+    "Adobe Certified Expert - Photoshop (2021)",
+    "Google UX Design Certificate (2022)",
+    "Scrum Master Certification - PSM I (2023)"
+  ],
+  "contact": {
+    "email": "ahmad.rizki.dev@gmail.com",
+    "whatsapp": "+62 812-3456-7890",
+    "github": "https://github.com/ahmadrizki",
+    "linkedin": "https://linkedin.com/in/ahmadrizkipratama"
+  }
+}

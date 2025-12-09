@@ -1,0 +1,21 @@
+Folder ini untuk menyimpan gambar yang digunakan dalam portfolio.
+
+Anda dapat menambahkan:
+- Foto profil personal
+- Screenshot project dan aplikasi
+- Logo perusahaan atau klien
+- Icon custom untuk skills
+- Background images
+- Mockup dan wireframe
+
+Format yang didukung:
+- JPG/JPEG (untuk foto)
+- PNG (untuk logo dengan transparansi)
+- SVG (untuk icon dan ilustrasi)
+- WebP (untuk optimasi performa)
+
+Tips:
+- Kompres gambar untuk performa yang lebih baik
+- Gunakan ukuran yang sesuai (jangan terlalu besar)
+- Untuk foto profil: 400x400px optimal
+- Untuk screenshot project: 600x400px optimal
